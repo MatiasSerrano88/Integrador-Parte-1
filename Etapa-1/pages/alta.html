@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/alta.css">
+    <title>Formulario de Alta</title>
+</head>
+<body>
+    <nav>
+        <a href="../index.html">Inicio</a> |
+        <a href="./alta.html">Alta</a> |
+        <a href="./contacto.html">Contacto</a> |
+        <a href="./nosotros.html">Nosotros</a>
+        <form class="buscadorForm">
+            <input type="text" id="buscador" name="buscador" placeholder="Buscar producto...">
+            <button type="submit">Buscar</button>
+        </form> 
+    </nav>
+
+    <h1>
+        Formulario de Alta
+    </h1>
+    <br>
+    <div class="altaDatos">
+        <form class="formulario" id="altaProducto">
+            <label for="nombre">Nombre: </label>
+            <input type="text" id="nombre" name="nombreProducto" placeholder="Nombre de Producto">
+            <br>
+            <br>
+            <label for="precio">Precio:</label>
+            <input type="number" id="precio" name="precioProducto" placeholder="Precio en $" required>
+            <br>
+            <br>
+            <label for="stock">Stock:</label>
+            <input type="number" id="stock" name="stockProducto" placeholder="Cantidad a Ingresar" required>
+            <br>
+            <br>
+            <label for="marca">Marca:</label>
+            <input type="text" id="marca" name="marcaProducto" placeholder="Marca del Fabricante" required>
+            <br>
+            <br>
+            <label for="categoria">Categoría:</label>
+            <input type="text" id="categoria" name="categoriaProducto" placeholder="Tipo de Producto" required>
+            <br>
+            <br>
+            <label for="descripcion-corta">Descripción corta:</label>
+            <input type="text" id="descripcion-corta" name="descripcion-cortaProducto" required>
+            <br>
+            <br>
+            <label for="descripcion-larga">Descripción larga:</label>
+            <br>
+            <textarea name="descripcionlarga" id="descripcion-larga"></textarea>
+            <br>
+            <br>
+            <label for="envio-sin-cargo">Envío sin cargo:</label>
+            <input type="checkbox" id="envio-sin-cargo" name="envio-sin-cargo">
+            <br>
+            <br>
+            <label for="edad-desde">Edad desde:</label>
+            <input type="number" id="edad-desde" name="edad-desde" required>
+            <br>
+            <br>
+            <label for="edad-hasta">Edad hasta:</label>
+            <input type="number" id="edad-hasta" name="edad-hasta" required>
+            <br>
+            <br>
+            <label for="foto">Foto:</label>
+            <input type="file" id="foto" name="fotoProducto" accept="image/*" required>
+            <br>
+            <br>
+            <div>
+                <button type="submit">
+                    Enviar
+                </button>
+                <br>
+                <br>
+                <button type="reset">
+                    Borrar Formulario
+                </button>
+            </div>
+        </form>
+    </div>
+    <br>
+    <footer>
+        <p>
+            &copy; 2025 Juguetería Cósmica. Todos los derechos reservados.
+        </p>
+        <p>
+            Diseñado por Serrano Matias. Futuro FullStack Engineer.
+        </p>
+    </footer>
+
+
+    <script src="../js/alta.js"></script>
+</body>
+</html>

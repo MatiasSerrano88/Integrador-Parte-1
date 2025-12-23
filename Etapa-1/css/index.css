@@ -1,0 +1,248 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('../assets/img/fondo.jpg');
+}
+
+nav{
+    padding: 10px;
+    text-align: right;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: bold;
+}
+nav a:hover{
+    text-decoration: underline;
+}
+
+.buscadorForm {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+button{
+    background-color: blueviolet;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+header{
+    text-align: center;
+    color: mistyrose;
+    padding: 20px;
+    margin: 25px;
+    font-style: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.ofertas {
+    text-align: center;
+    text-decoration: underline solid rgb(43, 109, 175);
+    font-size: xx-large;
+    border: solid rgb(47, 107, 167) 3px;
+    width: 800px;
+    margin: auto;
+    color: rgb(171, 194, 223);
+}
+
+.generalProductos{
+    margin: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 30px;
+}
+
+.buzzLightyear {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 15px;
+    width: 250px;
+    background-color: blueviolet;
+}
+
+.productoUno{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 15px;
+    width: 250px;
+    background-color: blueviolet;
+}
+
+.productoUno button{
+    margin-top: 70px;
+    width: 200px;
+    height: 50px;
+    border: none;
+    background-color: #0B76DA;
+    color: white;
+    border-radius: 150px;
+    font-size: larger;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.productoUno button:hover{
+    background-color: #02417c;
+}
+.productoUno img{
+    width: 100%;
+    border-radius: 40px;
+}
+
+.legoespacial{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 15px;
+    width: 250px;
+    background-color: blueviolet;
+}
+
+.productoDos{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 15px;
+    width: 250px;
+    background-color: blueviolet;
+}
+
+.productoDos button{
+    margin-top: 70px;
+    width: 200px;
+    height: 50px;
+    border: none;
+    background-color: #0B76DA;
+    color: white;
+    border-radius: 150px;
+    font-size: larger;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.productoDos button:hover{
+    background-color: #02417c;
+}
+.productoDos img{
+    width: 100%;
+    border-radius: 40px;
+}
+
+.alien {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 15px;
+    width: 250px;
+    background-color: blueviolet;
+}
+
+.productoTres {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 15px;
+    width: 250px;
+    background-color: blueviolet;
+}
+
+.productoTres button{
+    margin-top: 70px;
+    width: 200px;
+    height: 50px;
+    border: none;
+    background-color: #0B76DA;
+    color: white;
+    border-radius: 150px;
+    font-size: larger;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.productoTres button:hover{
+    background-color: #02417c;
+}
+.productoTres img{
+    width: 100%;
+    border-radius: 40px;
+}
+
+.juegoMesa{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 15px;
+    width: 250px;
+    background-color: blueviolet;
+}
+
+.productoCuatro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 15px;
+    width: 250px;
+    background-color: blueviolet;
+}
+
+.productoCuatro button{
+    margin-top: 70px;
+    width: 200px;
+    height: 50px;
+    border: none;
+    background-color: #0B76DA;
+    color: white;
+    border-radius: 150px;
+    font-size: larger;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+a{
+    text-decoration: none;
+    color: aliceblue;
+}
+
+.productoCuatro button:hover{
+    background-color: #02417c;
+}
+
+.productoCuatro img{
+    width: 80%;
+    height: 80%;
+    border-radius: 40px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    color: white;
+    position:relative;
+    width: auto;
+    bottom: 0;
+}
